@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aspark Owl — Электрический гиперкар</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="nav">
+    <div class="nav__logo">ASPARK</div>
+    <nav class="nav__links">
+      <a href="#hero">Главная</a>
+      <a href="#specs">Характеристики</a>
+      <a href="#about">О нас</a>
+      <a href="#privacy">Конфиденциальность</a>
+      <a href="#shop">Покупки</a>
+      <button id="shareBtn" class="nav__share" title="Скопировать ссылку на сайт">🔗 Поделиться</button>
+      <a href="#order" class="nav__cta">Заказать</a>
+    </nav>
+    <span id="copyToast" class="copy-toast">Ссылка скопирована ✓</span>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">電気スーパーカー · Made in Japan</p>
+      <h1 class="hero__title">ASPARK <span>OWL</span></h1>
+      <p class="hero__subtitle">Электрический гиперкар, который ускоряется быстрее, чем вы успеваете моргнуть.</p>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__num" data-target="1.69" data-suffix=" с" data-decimals="2">0</span>
+          <span class="stat__label">0–100 км/ч</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="1985" data-suffix=" л.с.">0</span>
+          <span class="stat__label">мощность</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num" data-target="413" data-suffix=" км/ч">0</span>
+          <span class="stat__label">макс. скорость</span>
+        </div>
+      </div>
+      <a href="#specs" class="btn btn--primary">Узнать больше</a>
+    </div>
+    <div class="hero__scroll">↓</div>
+  </section>
+
+  <!-- Характеристики -->
+  <section id="specs" class="section">
+    <h2 class="section__title">Технические характеристики</h2>
+    <p class="section__lead">Четыре электромотора, карбоновый монокок и инженерия на грани возможного.</p>
+    <div class="specs-grid">
+      <div class="spec-card"><div class="spec-card__val">1985</div><div class="spec-card__key">Мощность, л.с.</div></div>
+      <div class="spec-card"><div class="spec-card__val">2000</div><div class="spec-card__key">Крутящий момент, Н·м</div></div>
+      <div class="spec-card"><div class="spec-card__val">4</div><div class="spec-card__key">Электродвигателя</div></div>
+      <div class="spec-card"><div class="spec-card__val">64</div><div class="spec-card__key">Батарея, кВт·ч</div></div>
+      <div class="spec-card"><div class="spec-card__val">450</div><div class="spec-card__key">Запас хода, км</div></div>
+      <div class="spec-card"><div class="spec-card__val">1900</div><div class="spec-card__key">Масса, кг</div></div>
+      <div class="spec-card"><div class="spec-card__val">AWD</div><div class="spec-card__key">Полный привод</div></div>
+      <div class="spec-card"><div class="spec-card__val">50</div><div class="spec-card__key">Единиц в мире</div></div>
+    </div>
+  </section>
+
+  <!-- Динамика -->
+  <section id="perf" class="perf">
+    <div class="perf__inner">
+      <h2 class="section__title">Безумная динамика</h2>
+      <p class="section__lead">Owl разгоняется до 100 км/ч за 1.69 секунды — это быстрее, чем болиды Формулы-1.</p>
+      <div class="perf__bars">
+        <div class="bar">
+          <div class="bar__head"><span>Aspark Owl</span><span>1.69 с</span></div>
+          <div class="bar__track"><div class="bar__fill" style="--w: 18%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar__head"><span>Rimac Nevera</span><span>1.85 с</span></div>
+          <div class="bar__track"><div class="bar__fill" style="--w: 22%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar__head"><span>Tesla Roadster</span><span>1.99 с</span></div>
+          <div class="bar__track"><div class="bar__fill" style="--w: 26%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar__head"><span>Bugatti Chiron</span><span>2.40 с</span></div>
+          <div class="bar__track"><div class="bar__fill" style="--w: 40%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Дизайн / галерея -->
+  <section id="gallery" class="section">
+    <h2 class="section__title">Дизайн</h2>
+    <p class="section__lead">Сверхнизкий силуэт высотой 99 см и регулируемый клиренс для реальных дорог.</p>
+    <div class="gallery">
+      <div class="gallery__item">
+        <div class="gallery__art art--1"></div>
+        <span>Карбоновый монокок</span>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__art art--2"></div>
+        <span>Дверь-крылья</span>
+      </div>
+      <div class="gallery__item">
+        <div class="gallery__art art--3"></div>
+        <span>Активная аэродинамика</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- О нас -->
+  <section id="about" class="section">
+    <h2 class="section__title">О нас</h2>
+    <p class="section__lead">Aspark Co., Ltd — инженерная компания из Нагои, Япония.</p>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>Миссия</h3>
+        <p>Доказать, что электромобиль может быть самым быстрым и самым желанным автомобилем на планете.</p>
+      </div>
+      <div class="about-card">
+        <h3>Инженерия</h3>
+        <p>Карбоновый монокок, четыре электромотора и собственная система управления тягой, разработанная с нуля.</p>
+      </div>
+      <div class="about-card">
+        <h3>Эксклюзивность</h3>
+        <p>Всего 50 экземпляров в мире. Каждый Owl собирается вручную под конкретного владельца.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Конфиденциальность -->
+  <section id="privacy" class="perf">
+    <div class="perf__inner privacy">
+      <h2 class="section__title">Конфиденциальность</h2>
+      <p class="section__lead">Мы уважаем ваши данные и используем их только для оформления заявки.</p>
+      <ul class="privacy__list">
+        <li>Данные форм (имя, email) применяются исключительно для связи по вашей заявке.</li>
+        <li>Мы не передаём персональные данные третьим лицам без вашего согласия.</li>
+        <li>Сайт не использует скрытые трекеры и не продаёт данные рекламодателям.</li>
+        <li>Вы можете запросить удаление своих данных в любой момент.</li>
+      </ul>
+      <p class="privacy__note">Это демонстрационный сайт. Реальные данные не собираются и не хранятся.</p>
+    </div>
+  </section>
+
+  <!-- Покупки -->
+  <section id="shop" class="section">
+    <h2 class="section__title">Покупки</h2>
+    <p class="section__lead">Аксессуары и комплектации для владельцев Aspark Owl.</p>
+    <div class="shop-grid">
+      <div class="shop-card">
+        <div class="shop-card__art art--1"></div>
+        <h3>Зарядная станция</h3>
+        <p class="shop-card__price">$12 000</p>
+        <button class="btn btn--primary buy-btn">В корзину</button>
+      </div>
+      <div class="shop-card">
+        <div class="shop-card__art art--2"></div>
+        <h3>Карбоновый обвес</h3>
+        <p class="shop-card__price">$48 000</p>
+        <button class="btn btn--primary buy-btn">В корзину</button>
+      </div>
+      <div class="shop-card">
+        <div class="shop-card__art art--3"></div>
+        <h3>Эксклюзивный мерч</h3>
+        <p class="shop-card__price">$650</p>
+        <button class="btn btn--primary buy-btn">В корзину</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Заказ -->
+  <section id="order" class="order">
+    <div class="order__inner">
+      <h2 class="section__title">Зарезервировать</h2>
+      <p class="section__lead">Цена от $3 200 000. Производство ограничено 50 экземплярами.</p>
+      <form class="order-form" id="orderForm">
+        <input type="text" placeholder="Имя" required />
+        <input type="email" placeholder="Email" required />
+        <select required>
+          <option value="" disabled selected>Цвет</option>
+          <option>Carbon Black</option>
+          <option>Pearl White</option>
+          <option>Racing Red</option>
+        </select>
+        <button type="submit" class="btn btn--primary">Оставить заявку</button>
+      </form>
+      <p class="order__msg" id="orderMsg"></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Aspark Owl — демонстрационный сайт. Не является официальным ресурсом Aspark Co., Ltd.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
